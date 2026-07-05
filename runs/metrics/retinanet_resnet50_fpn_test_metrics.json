@@ -1,0 +1,18 @@
+{
+  "model": "retinanet_resnet50_fpn",
+  "engine": "torchvision",
+  "name": "retinanet_resnet50_fpn",
+  "family": "One-stage RetinaNet + focal loss",
+  "strengths": "Focal loss помогает при дисбалансе классов helmet/no_helmet/person.",
+  "weaknesses": "Может давать больше ложных боксов на сложном фоне без аккуратного threshold tuning.",
+  "map50_95": 0.382846,
+  "map50": 0.592873,
+  "precision": 0.718498,
+  "recall": 0.887653,
+  "false_positives": 907,
+  "misses": 293,
+  "inference_ms": 36.44,
+  "fps": 27.442,
+  "model_size_mb": 123.309,
+  "checkpoint": "models/checkpoints/retinanet_resnet50_fpn_best.pt"
+}

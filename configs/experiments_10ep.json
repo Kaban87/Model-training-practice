@@ -1,0 +1,59 @@
+{
+  "data_dir": "dataset_hardhat_detection",
+  "output_dir": "artifacts",
+  "common": {
+    "epochs": 10,
+    "batch_size": 4,
+    "image_size": 640,
+    "learning_rate": 0.005,
+    "weight_decay": 0.0005,
+    "num_workers": 0,
+    "seed": 42,
+    "pretrained": true,
+    "amp": true,
+    "confidence": 0.25,
+    "iou": 0.5
+  },
+  "models": [
+    {
+      "name": "yolov8n",
+      "engine": "ultralytics",
+      "architecture": "YOLOv8 one-stage anchor-free detector",
+      "model": "yolov8n.pt",
+      "batch_size": 16,
+      "note": "Fast baseline and likely best speed for demo/video."
+    },
+    {
+      "name": "rtdetr_l",
+      "engine": "ultralytics",
+      "architecture": "RT-DETR transformer detector",
+      "model": "rtdetr-l.pt",
+      "batch_size": 8,
+      "note": "Transformer detector; useful comparison on occlusions and clutter."
+    },
+    {
+      "name": "fasterrcnn_resnet50_fpn",
+      "engine": "torchvision",
+      "architecture": "Two-stage Faster R-CNN with FPN",
+      "batch_size": 4,
+      "learning_rate": 0.0025,
+      "note": "Strong localization baseline; slower inference."
+    },
+    {
+      "name": "retinanet_resnet50_fpn",
+      "engine": "torchvision",
+      "architecture": "One-stage RetinaNet with focal loss",
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "note": "Handles class imbalance better than plain one-stage detectors."
+    },
+    {
+      "name": "fcos_resnet50_fpn",
+      "engine": "torchvision",
+      "architecture": "Anchor-free FCOS detector",
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "note": "Anchor-free alternative; useful when object scales vary strongly."
+    }
+  ]
+}

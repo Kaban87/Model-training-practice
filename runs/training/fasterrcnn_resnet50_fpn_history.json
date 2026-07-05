@@ -1,0 +1,102 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.4252570047179858,
+    "map50_95": 0.367751,
+    "map50": 0.595964,
+    "precision": 0.684835,
+    "recall": 0.913754,
+    "false_positives": 1648,
+    "misses": 338
+  },
+  {
+    "epoch": 2,
+    "loss": 0.3322750455207295,
+    "map50_95": 0.377889,
+    "map50": 0.60862,
+    "precision": 0.679008,
+    "recall": 0.921919,
+    "false_positives": 1708,
+    "misses": 306
+  },
+  {
+    "epoch": 3,
+    "loss": 0.3002682912753688,
+    "map50_95": 0.380238,
+    "map50": 0.60936,
+    "precision": 0.716184,
+    "recall": 0.921409,
+    "false_positives": 1431,
+    "misses": 308
+  },
+  {
+    "epoch": 4,
+    "loss": 0.27731026756101185,
+    "map50_95": 0.377634,
+    "map50": 0.594143,
+    "precision": 0.746897,
+    "recall": 0.905843,
+    "false_positives": 1203,
+    "misses": 369
+  },
+  {
+    "epoch": 5,
+    "loss": 0.25682502730290097,
+    "map50_95": 0.37392,
+    "map50": 0.598172,
+    "precision": 0.813649,
+    "recall": 0.903547,
+    "false_positives": 811,
+    "misses": 378
+  },
+  {
+    "epoch": 6,
+    "loss": 0.23586308981842466,
+    "map50_95": 0.376506,
+    "map50": 0.598722,
+    "precision": 0.722653,
+    "recall": 0.903547,
+    "false_positives": 1359,
+    "misses": 378
+  },
+  {
+    "epoch": 7,
+    "loss": 0.21471505388551287,
+    "map50_95": 0.376971,
+    "map50": 0.596427,
+    "precision": 0.815972,
+    "recall": 0.899464,
+    "false_positives": 795,
+    "misses": 394
+  },
+  {
+    "epoch": 8,
+    "loss": 0.19597408357726204,
+    "map50_95": 0.379923,
+    "map50": 0.593867,
+    "precision": 0.781729,
+    "recall": 0.897423,
+    "false_positives": 982,
+    "misses": 402
+  },
+  {
+    "epoch": 9,
+    "loss": 0.18101307786140178,
+    "map50_95": 0.380055,
+    "map50": 0.598703,
+    "precision": 0.805067,
+    "recall": 0.899974,
+    "false_positives": 854,
+    "misses": 392
+  },
+  {
+    "epoch": 10,
+    "loss": 0.17278930894798702,
+    "map50_95": 0.381034,
+    "map50": 0.597526,
+    "precision": 0.819409,
+    "recall": 0.898443,
+    "false_positives": 776,
+    "misses": 398
+  }
+]

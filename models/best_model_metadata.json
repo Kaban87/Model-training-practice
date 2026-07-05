@@ -1,0 +1,21 @@
+{
+  "score": 0.5224238999999999,
+  "best": {
+    "model": "rtdetr_l",
+    "engine": "ultralytics",
+    "architecture": "RT-DETR transformer detector",
+    "map50_95": "0.424843",
+    "map50": "0.625169",
+    "precision": "0.625892",
+    "recall": "0.607729",
+    "false_positives": "",
+    "misses": "",
+    "inference_ms": "14.39",
+    "fps": "69.495",
+    "model_size_mb": "63.152",
+    "checkpoint": "models/best.pt",
+    "notes": "Transformer-подход, часто лучше обрабатывает сложный фон и взаимные перекрытия."
+  },
+  "selection_formula": "0.70*mAP50_95 + 0.20*mAP50 + 0.10*normalized_fps",
+  "checkpoint": "models/best.pt"
+}

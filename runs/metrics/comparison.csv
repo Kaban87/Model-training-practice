@@ -1,0 +1,6 @@
+model,engine,architecture,map50_95,map50,precision,recall,false_positives,misses,inference_ms,fps,model_size_mb,checkpoint,notes
+yolov8n,ultralytics,YOLOv8 one-stage anchor-free detector,0.396901,0.593759,0.623467,0.582057,,,3.297,303.273,5.956,models/checkpoints/yolov8n_best.pt,"Очень быстрый baseline, удобен для видео и демо-приложения."
+rtdetr_l,ultralytics,RT-DETR transformer detector,0.424843,0.625169,0.625892,0.607729,,,14.39,69.495,63.152,models/best.pt,"Transformer-подход, часто лучше обрабатывает сложный фон и взаимные перекрытия."
+fasterrcnn_resnet50_fpn,torchvision,Two-stage Faster R-CNN + FPN,0.383805,0.597545,0.804734,0.886503,561,296,36.125,27.681,158.096,models/checkpoints/fasterrcnn_resnet50_fpn_best.pt,Хорошая локализация объектов и устойчивый baseline для небольших датасетов.
+retinanet_resnet50_fpn,torchvision,One-stage RetinaNet + focal loss,0.382846,0.592873,0.718498,0.887653,907,293,36.44,27.442,123.309,models/checkpoints/retinanet_resnet50_fpn_best.pt,Focal loss помогает при дисбалансе классов helmet/no_helmet/person.
+fcos_resnet50_fpn,torchvision,Anchor-free FCOS + FPN,0.388939,0.613877,0.308443,0.932899,5455,175,32.87,30.423,122.845,models/checkpoints/fcos_resnet50_fpn_best.pt,"Не зависит от anchor-настроек, полезен для разных масштабов голов и людей."

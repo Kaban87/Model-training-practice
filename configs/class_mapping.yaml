@@ -1,0 +1,55 @@
+canonical_classes:
+  - helmet
+  - no_helmet_head
+  - person
+
+aliases:
+  helmet:
+    - helmet
+    - hardhat
+    - hard hat
+    - safety helmet
+    - safety-helmet
+    - with helmet
+    - wear helmet
+    - worker helmet
+    - каска
+    - в каске
+
+  no_helmet_head:
+    - head
+    - no helmet
+    - no hardhat
+    - no hard hat
+    - without helmet
+    - without hardhat
+    - bare head
+    - barehead
+    - person without helmet
+    - no_helmet
+    - no-hardhat
+    - нет каски
+    - без каски
+
+  person:
+    - person
+    - worker
+    - human
+    - pedestrian
+    - people
+    - человек
+    - рабочий
+
+ignored_labels:
+  - vest
+  - safety vest
+  - reflective vest
+  - mask
+  - goggles
+  - boot
+  - boots
+  - glove
+  - machinery
+  - vehicle
+  - background
+  - ignore

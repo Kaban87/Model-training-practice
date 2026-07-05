@@ -1,0 +1,16 @@
+{
+  "model": "yolov8n",
+  "engine": "ultralytics",
+  "architecture": "YOLOv8 one-stage anchor-free detector",
+  "map50_95": 0.396901,
+  "map50": 0.593759,
+  "precision": 0.623467,
+  "recall": 0.582057,
+  "false_positives": "",
+  "misses": "",
+  "inference_ms": 3.297,
+  "fps": 303.273,
+  "model_size_mb": 5.956,
+  "checkpoint": "models/checkpoints/yolov8n_best.pt",
+  "notes": "Очень быстрый baseline, удобен для видео и демо-приложения."
+}

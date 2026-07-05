@@ -1,0 +1,14 @@
+pandas>=2.0
+pyyaml>=6.0
+pillow>=10.0
+tqdm>=4.66
+imagehash>=4.3
+opencv-python>=4.8
+matplotlib>=3.8
+streamlit>=1.35
+ultralytics>=8.2
+torchmetrics>=1.4
+pycocotools>=2.0
+openpyxl>=3.1
+tabulate>=0.9
+pytest>=8.0

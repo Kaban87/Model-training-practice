@@ -1,0 +1,18 @@
+{
+  "model": "fasterrcnn_resnet50_fpn",
+  "engine": "torchvision",
+  "name": "fasterrcnn_resnet50_fpn",
+  "family": "Two-stage Faster R-CNN + FPN",
+  "strengths": "Хорошая локализация объектов и устойчивый baseline для небольших датасетов.",
+  "weaknesses": "Медленнее one-stage моделей, тяжелее для видео в реальном времени.",
+  "map50_95": 0.383805,
+  "map50": 0.597545,
+  "precision": 0.804734,
+  "recall": 0.886503,
+  "false_positives": 561,
+  "misses": 296,
+  "inference_ms": 36.125,
+  "fps": 27.681,
+  "model_size_mb": 158.096,
+  "checkpoint": "models/checkpoints/fasterrcnn_resnet50_fpn_best.pt"
+}
